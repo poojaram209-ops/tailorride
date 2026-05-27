@@ -4,9 +4,9 @@ import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import {
   Home, Package, TrendingUp, Star, User, LogOut, Bell, MapPin,
-  Scissors, Clock, CheckCircle, X, Phone, ArrowRight, Zap,
-  Battery, Wifi, ChevronRight, BarChart3, Calendar, DollarSign,
-  AlertCircle, Truck, RefreshCw
+  Scissors, CheckCircle, X, Phone, Zap,
+  ChevronRight, DollarSign,
+  Truck, RefreshCw
 } from 'lucide-react'
 
 const PAST_ORDERS = [
