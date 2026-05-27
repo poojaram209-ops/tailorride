@@ -6,7 +6,7 @@ import {
   Home, Package, TrendingUp, Star, User, LogOut, Bell, MapPin,
   Scissors, Clock, CheckCircle, X, Phone, ArrowRight, Zap,
   Battery, Wifi, ChevronRight, BarChart3, Calendar, DollarSign,
-  Toggle, AlertCircle, Truck, RefreshCw
+  AlertCircle, Truck, RefreshCw
 } from 'lucide-react'
 
 const PAST_ORDERS = [
